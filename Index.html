@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>3 Point Trader</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>India's Most Elite Community</title>
   
-<!-- Meta Pixel Code -->
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Outfit:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+   <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -18,235 +19,388 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1331879172462211');
+fbq('init', '989846237432870');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1331879172462211&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=989846237432870&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+ <script>
+  function redirect() {
+    var eventId = 'sub_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    if (typeof fbq === 'function') {
+      fbq('track', 'Subscribe', {}, { eventID: eventId });
+    }
+    setTimeout(function() {
+      window.location = "https://t.me/+W7XvgAa258xjZDg1";
+    }, 250);
+  }
+ </script>
+  <style>
+    /* Reset & Base Setup */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
 
-<!-- AUTO TELEGRAM REDIRECT -->
-<script>
-setTimeot(function(){
-window.location.href="https://telegram.me/+qrNH6mFV6lRlYWRl";
-},800);
-</script>
+    body {
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #07070a;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-x: hidden;
+      position: relative;
+    }
 
-<style>
+    /* Dynamic Grid & Particle Aura Background */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: 
+        linear-gradient(rgba(255, 170, 0, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 170, 0, 0.05) 1px, transparent 1px);
+      background-size: 32px 32px;
+      z-index: 1;
+      pointer-events: none;
+    }
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
+    .ambient-glow {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(255, 153, 0, 0.18) 0%, rgba(0, 153, 255, 0.08) 50%, transparent 70%);
+      filter: blur(60px);
+      z-index: 1;
+      pointer-events: none;
+    }
 
-body{
-font-family:'Oxanium',sans-serif;
-min-height:100vh;
-background:url('https://i.ibb.co/7x4vqZqd/image.jpg') center/cover no-repeat;
-display:flex;
-align-items:center;
-justify-content:center;
-position:relative;
-overflow:hidden;
-}
+    /* Main Container Card */
+    .card {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 380px;
+      background: rgba(18, 16, 12, 0.78);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 170, 0, 0.28);
+      border-radius: 28px;
+      padding: 34px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      box-shadow: 
+        0 20px 50px rgba(0, 0, 0, 0.85),
+        0 0 30px rgba(255, 153, 0, 0.15),
+        inset 0 1px 1px rgba(255, 255, 255, 0.15);
+    }
 
-body::before{
-content:"";
-position:absolute;
-inset:0;
-background:radial-gradient(circle at top, rgba(0,0,0,0.6), rgba(0,0,0,0.95));
-z-index:0;
-}
+    /* Top Title */
+    .title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 900;
+      line-height: 1.25;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 24px;
+      background: linear-gradient(135deg, #ffffff 0%, #ffd778 45%, #ff9900 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 8px rgba(255, 153, 0, 0.3));
+    }
 
-@keyframes float{
-0%{transform:translateY(0px);}
-50%{transform:translateY(-8px);}
-100%{transform:translateY(0px);}
-}
+    /* Central Circle Avatar Container */
+    .circle-wrapper {
+      position: relative;
+      width: 170px;
+      height: 170px;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
 
-.card{
-position:relative;
-z-index:2;
-backdrop-filter:blur(18px);
-background:rgba(255,255,255,0.06);
-border:1px solid rgba(255,215,0,0.3);
-border-radius:26px;
-padding:45px 30px;
-max-width:420px;
-width:95%;
-text-align:center;
-color:#fff;
-box-shadow:0 30px 80px rgba(0,0,0,0.9);
-animation:fadeUp 1s ease;
-}
+    .circle-glow {
+      position: absolute;
+      inset: -6px;
+      border-radius: 50%;
+      background: conic-gradient(from 0deg, #ffaa00, #ff4500, #ffd700, #ff8c00, #ffaa00);
+      filter: blur(8px);
+      opacity: 0.8;
+      animation: spinRing 8s linear infinite;
+    }
 
-.logo{
-width:125px;
-height:125px;
-border-radius:50%;
-border:3px solid #FFD700;
-margin-bottom:20px;
-box-shadow:0 0 35px rgba(255,215,0,0.7);
-animation:float 3s ease-in-out infinite;
-}
+    .circle-ring {
+      position: absolute;
+      inset: -3px;
+      border-radius: 50%;
+      background: conic-gradient(from 0deg, #ffaa00, #ff5500, #ffd700, #ffaa00);
+      animation: spinRing 6s linear infinite;
+    }
 
-h1{
-font-size:25px;
-color:#FFD700;
-margin-bottom:8px;
-letter-spacing:1px;
-}
+    .circle-img-box {
+      position: relative;
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #0d0d12;
+      border: 4px solid #14131a;
+      box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.8);
+      z-index: 3;
+    }
 
-h2{
-font-size:18px;
-margin-bottom:15px;
-}
+    .circle-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
 
-.sub{
-font-size:14px;
-opacity:0.9;
-margin-bottom:28px;
-}
+    /* Social Proof Counter */
+    .social-proof {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 1rem;
+      font-weight: 700;
+    }
 
-.btn{
-display:inline-block;
-padding:17px 45px;
-border-radius:18px;
-background:linear-gradient(135deg,#00c6ff,#005bbb);
-color:#fff;
-font-weight:700;
-text-decoration:none;
-font-size:15px;
-transition:0.4s ease;
-box-shadow:0 15px 40px rgba(0,176,255,0.6);
-position:relative;
-overflow:hidden;
-}
+    .pulse-dot-box {
+      position: relative;
+      width: 10px;
+      height: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
 
-.btn::before{
-content:"";
-position:absolute;
-top:0;
-left:-120%;
-width:120%;
-height:100%;
-background:linear-gradient(120deg,transparent,rgba(255,255,255,0.4),transparent);
-transition:0.6s;
-}
+    .pulse-dot {
+      width: 10px;
+      height: 10px;
+      background-color: #00e676;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #00e676;
+    }
 
-.btn:hover::before{
-left:120%;
-}
+    .pulse-ring {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid #00e676;
+      animation: ripple 2s cubic-bezier(0, 0.2, 0.8, 1) infinite;
+    }
 
-.btn:hover{
-transform:translateY(-5px);
-box-shadow:0 25px 60px rgba(0,176,255,1);
-}
+    .count-num {
+      color: #00e676;
+      font-family: 'Space Grotesk', monospace;
+      font-weight: 700;
+    }
 
-.badge{
-margin:25px 0;
-background:linear-gradient(135deg,#ffffff,#f3f3f3);
-color:#d60000;
-font-weight:700;
-padding:7px 16px;
-border-radius:8px;
-display:inline-block;
-font-size:13px;
-box-shadow:0 5px 20px rgba(0,0,0,0.4);
-}
+    .count-text {
+      color: #ffffff;
+    }
 
-.points{
-list-style:none;
-margin:20px 0;
-font-size:14px;
-font-family:'Poppins',sans-serif;
-}
+    /* Subtitle */
+    .subtitle {
+      font-family: 'Space Grotesk', monospace;
+      font-size: 0.82rem;
+      letter-spacing: 2px;
+      text-transform: lowercase;
+      color: rgba(255, 255, 255, 0.55);
+      margin-bottom: 24px;
+    }
 
-.points li{
-margin:9px 0;
-}
+    /* CTA Button */
+    .btn-container {
+      width: 100%;
+      margin-bottom: 22px;
+    }
 
-.ads-tag{
-margin-top:18px;
-font-size:13px;
-padding:8px 14px;
-border-radius:8px;
-background:rgba(255,255,255,0.08);
-border:1px solid rgba(255,255,255,0.2);
-font-family:'Poppins',sans-serif;
-}
+    .btn {
+      position: relative;
+      width: 100%;
+      padding: 16px 20px;
+      background: linear-gradient(135deg, #009dff 0%, #0066cc 100%);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 16px;
+      color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 900;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      box-shadow: 
+        0 10px 28px rgba(0, 153, 255, 0.45),
+        inset 0 1px 1px rgba(255, 255, 255, 0.4);
+      transition: all 0.25s ease;
+      overflow: hidden;
+    }
 
-.ads-tag a{
-color:#00c6ff;
-font-weight:700;
-text-decoration:none;
-}
+    .btn:hover {
+      background: linear-gradient(135deg, #1ab0ff 0%, #0077e6 100%);
+      transform: translateY(-2px);
+      box-shadow: 
+        0 14px 34px rgba(0, 153, 255, 0.6),
+        inset 0 1px 2px rgba(255, 255, 255, 0.6);
+    }
 
-.risk{
-font-size:12px;
-opacity:0.75;
-margin-top:10px;
-}
+    .btn:active {
+      transform: translateY(1px);
+    }
 
-@keyframes fadeUp{
-from{
-opacity:0;
-transform:translateY(40px);
-}
-to{
-opacity:1;
-transform:translateY(0);
-}
-}
+    /* Telegram Icon inside Button */
+    .telegram-icon {
+      width: 24px;
+      height: 24px;
+      fill: #ffffff;
+    }
 
-@media(max-width:480px){
-h1{font-size:19px;}
-h2{font-size:16px;}
-.btn{padding:15px 30px;}
-}
+    .btn-shine {
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      transform: skewX(-20deg);
+      animation: shine 4s infinite 1s;
+    }
 
-</style>
+    /* Verified Footer Badge */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #ffd277;
+    }
+
+    .badge-icon {
+      width: 12px;
+      height: 12px;
+      fill: #ffaa00;
+    }
+
+    /* Keyframes */
+    @keyframes spinRing {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes ripple {
+      0% { transform: scale(0.6); opacity: 1; }
+      100% { transform: scale(2.2); opacity: 0; }
+    }
+
+    @keyframes shine {
+      0% { left: -100%; }
+      20%, 100% { left: 140%; }
+    }
+
+    /* Responsive */
+    @media (max-width: 400px) {
+      .card {
+        padding: 28px 18px;
+      }
+      .title {
+        font-size: 1.3rem;
+      }
+      .circle-wrapper {
+        width: 150px;
+        height: 150px;
+      }
+      .circle-img-box {
+        width: 140px;
+        height: 140px;
+      }
+      .btn {
+        font-size: 1rem;
+        padding: 14px 16px;
+      }
+    }
+  </style>
 </head>
-
 <body>
 
-<div class="card">
+  <!-- Ambient Glow Effect -->
+  <div class="ambient-glow"></div>
 
-<img src="https://i.postimg.cc/mr1ySwKD/3-Point-Trader-Photo.png" class="logo">
+  <!-- Main Card Container -->
+  <div class="card">
+    
+    <!-- Top Headline -->
+    <h1 class="title">
+      INDIA'S MOST ELITE<br>COMMUNITY
+    </h1>
 
-<h1>3 Point Trader</h1>
-<h2>🔥 DAILY MARKET UPDATES 🔥</h2>
+    <!-- Central Circle with Image -->
+    <div class="circle-wrapper">
+      <div class="circle-glow"></div>
+      <div class="circle-ring"></div>
+      <div class="circle-img-box">
+        <img src="https://i.ibb.co/fY4xddxK/image.webp" alt="Elite Community Emblem">
+      </div>
+    </div>
 
-<p class="sub">
-NIFTY • BANKNIFTY • STOCK OPTIONS
-</p>
+    <!-- Live Counter -->
+    <div class="social-proof">
+      <div class="pulse-dot-box">
+        <div class="pulse-dot"></div>
+        <div class="pulse-ring"></div>
+      </div>
+      <span class="count-num">36,520</span>
+      <span class="count-text">members joined</span>
+    </div>
 
-<a href="https://telegram.me/+qrNH6mFV6lRlYWRl" class="btn" onclick="fbq('track','Lead')">
-🚀 Join Free Telegram Channel
-</a>
+    <!-- Subtitle Slogan -->
+    <p class="subtitle">join now dont wait</p>
 
-<div class="badge">
-🇮🇳 India’s Trusted Stock Market Channel
-</div>
+    <!-- Primary Button with onclick="redirect()" -->
+    <div class="btn-container">
+      <button class="btn" onclick="redirect()">
+        <div class="btn-shine"></div>
+        <svg class="telegram-icon" viewBox="0 0 24 24">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.67-.52.36-1 .54-1.42.53-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.37-.49 1.02-.75 3.99-1.74 6.66-2.89 8.01-3.45 3.81-1.58 4.6-1.86 5.12-1.87.11 0 .37.03.54.17.14.12.18.28.2.45-.02.07-.01.24-.03.39z"/>
+        </svg>
+        <span>JOIN TELEGRAM</span>
+      </button>
+    </div>
 
-<ul class="points">
-<li>✔ Proper Stop Loss & Targets</li>
-<li>✔ Daily Market Upadtes Free</li>
-<li>✔ F&O Views for Study Purpose Only</li>
-</ul>
+    <!-- Verified Footer Badge -->
+    <div class="badge">
+      <svg class="badge-icon" viewBox="0 0 24 24">
+        <path d="M12 2L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-3zm-2 16l-4-4 1.41-1.41L10 15.17l6.59-6.59L18 10l-8 8z"/>
+      </svg>
+      <span>VERIFIED COMMUNITY</span>
+    </div>
 
-<p class="risk">
-⚠️ Market Investments are subject to Market risks
-</p>
-
-<div class="ads-tag">
-🔥 Managed by 
-<a href="https://telegram.me/+qrNH6mFV6lRlYWRl" target="_blank">@Adskillagency</a>
-</div>
-
-</div>
+  </div>
 
 </body>
 </html>
